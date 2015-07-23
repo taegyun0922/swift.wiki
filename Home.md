@@ -1,8 +1,12 @@
 WIKI -
 STUDY FOR SWIFT LANGUAGE
 
-# 목적 / 목표
-## 1. test
+# 개요
+## 목적
+## 목표
+## 대상
+
+# 1. test
 # 
 
 # 
