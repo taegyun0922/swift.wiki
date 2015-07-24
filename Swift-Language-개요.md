@@ -9,4 +9,4 @@
 ## ?
 
 ## Discussion Section
-- Google Docs []
+- Google Docs [https://goo.gl/UyLLAF]
