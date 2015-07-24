@@ -5,6 +5,20 @@ STUDY FOR SWIFT LANGUAGE
 ## 목적
 - Apple의 iOS, OS X 운용체제 App 개발을 위한 Swift Language 학습을 위함이다.
 - Swift Language 이외, App 개발을 위한 iOS Framework, 라이브러리등의 학습도 포함한다.
+- Swift Language 버전은 1.0 ~ 2.0 까지를 포함한다.
+- iOS 버전은 8.0 ~ 9.0 까지를 포함한다.
 
 ## 목표
+- Swift Language를 이용한 Object Oriented Programming, Protocol Oriented Programming 을 가능하게 하기 위함이다.
+- Swift Language를 이용한 iOS App 개발이 가능하도록 하기 위함이다.
+- App 개발 단계에서 연동에 필요한 Database, XML, JSON 등을 다룰 수 있게 하기 위함이다.
+- App 하나를 개발하기 위하여 전반에 걸쳐 필요한 작업을 최대한 모두 다룬다.
+
 ## 대상
+- Programming의 기초가 있는 사람 ( C, C++, Java, Obj-C 등을 다루어본 적이 있고 문법에 익숙한 사람 )
+- Swift Language를 처음 접해보는 사람.
+- iOS App 개발을 해보고자 하는 사람.
+
+## 참가자
+- 박찬성 ( chansung18@gmail.com )
+- 김태균 ( taegyun0922@gmail.com )
