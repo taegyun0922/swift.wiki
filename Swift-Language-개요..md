@@ -1,7 +1,8 @@
 ## Swift Language 소개 [ https://goo.gl/lQhdQ9 ]
-- Swift Language는 iOS, OS X 운용체제 앱 개발을 위한 새로운 프로그래밍 언어이다. 
+- Swift는 iOS, OS X 운용체제 앱 개발을 위한 새로운 프로그래밍 언어이며, C 언어와 완전한 호환성을 제공 한다. 
+- Swift는 안전한(Safe) 프로그래밍 패턴에 대한 메커니즘을 수용 및 현대언어들이 가지는 "프로그래밍을 보다 쉽게/유연하게" 라는 특징을 가진다.
+- Swift는 오랜시간동안 성숙된 Cocoa/Cocoa Touch 프레임워크의 지원을 받는다. (iOS/OS X 개발 호환성)
 
-Swift is a new programming language for iOS and OS X apps that builds on the best of C and Objective-C, without the constraints of C compatibility. Swift adopts safe programming patterns and adds modern features to make programming easier, more flexible, and more fun. Swift’s clean slate, backed by the mature and much-loved Cocoa and Cocoa Touch frameworks, is an opportunity to reimagine how software development works.
 
 Swift has been years in the making. Apple laid the foundation for Swift by advancing our existing compiler, debugger, and framework infrastructure. We simplified memory management with Automatic Reference Counting (ARC). Our framework stack, built on the solid base of Foundation and Cocoa, has been modernized and standardized throughout. Objective-C itself has evolved to support blocks, collection literals, and modules, enabling framework adoption of modern language technologies without disruption. Thanks to this groundwork, we can now introduce a new language for the future of Apple software development.
 
