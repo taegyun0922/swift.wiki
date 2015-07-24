@@ -19,9 +19,11 @@ STUDY FOR SWIFT LANGUAGE
 - Swift Language를 처음 접해보는 사람.
 - iOS App 개발을 해보고자 하는 사람.
 
-## 페이지 구성
+## 구성
 - 날짜별 카테고리 구성. (히스토리 관리)
 - 주제별 카테고리 구성.
+- 각 페이지는 Discussion을 위한 Google Docs의 오픈 도큐먼트를 포함한다.
+- Discussion등을 통해 의미 있는 예제가 생길시에, 페이지에 실습이 가능한 형태로 Wiki 업데이트를 한다.
 
 ## 참가자
 - 박찬성 ( chansung18@gmail.com )
