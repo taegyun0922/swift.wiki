@@ -15,9 +15,13 @@ STUDY FOR SWIFT LANGUAGE
 - App 하나를 개발하기 위하여 전반에 걸쳐 필요한 작업을 최대한 모두 다룬다.
 
 ## 대상
-- Programming의 기초가 있는 사람 ( C, C++, Java, Obj-C 등을 다루어본 적이 있고 문법에 익숙한 사람 )
+- Programming의 기초가 있는 사람. ( C, C++, Java, Obj-C 등을 다루어본 적이 있고 문법에 익숙한 사람 )
 - Swift Language를 처음 접해보는 사람.
 - iOS App 개발을 해보고자 하는 사람.
+
+## 페이지 구성
+- 날짜별 카테고리 구성. (히스토리 관리)
+- 주제별 카테고리 구성.
 
 ## 참가자
 - 박찬성 ( chansung18@gmail.com )
