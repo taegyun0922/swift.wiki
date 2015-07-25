@@ -6,7 +6,5 @@
 - Objective-C(Obj-C) 개발자에게 친숙할 수 있는 언어이며, Obj-C 언어가 제공하던 코드 가독성, 동적 객체 모델등을 모두 수용한다.
 - 현재 존재하는 Cocoa 프레임워크와 Obj-C와의 상호 호환등을 특별한 문법 없이, 자연스럽게 사용 가능하다.
  
-## ?
-
 ## Discussion Section
 - Google Docs [ https://goo.gl/UyLLAF ]
