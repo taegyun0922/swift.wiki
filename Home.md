@@ -24,6 +24,8 @@ STUDY FOR SWIFT LANGUAGE
 - 주제별 카테고리 구성.
 - 각 페이지는 Discussion을 위한 Google Docs의 오픈 도큐먼트를 포함한다.
 - Discussion등을 통해 의미 있는 예제가 생길시에, 페이지에 실습이 가능한 형태로 Wiki 업데이트를 한다.
+  - Discussion Section은 모든 챕터에 포함된다.
+  - Discussion Section은 간이 문제를 포함한다.
 
 ## 참가자
 - 박찬성 ( chansung18@gmail.com )
@@ -34,3 +36,4 @@ STUDY FOR SWIFT LANGUAGE
 - 또한, 각 Wiki 페이지에 실습 세션이 있는 경우, 해당 코드를 GitHub Repository에 업로드 한다.
   - 파일명/프로젝트명은 챕터번호_실습인덱스_영문이니셜로 한다.
   - 예) 01_01_csp.swift
+- 또한, 각 Wiki 페이지에 제시된 간이 문제에 대하여 풀이를 남겨야 한다.
