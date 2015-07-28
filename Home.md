@@ -28,3 +28,9 @@ STUDY FOR SWIFT LANGUAGE
 ## 참가자
 - 박찬성 ( chansung18@gmail.com )
 - 김태균 ( taegyun0922@gmail.com )
+
+## 참가자의 롤
+- 각 Wiki 페이지의 마지막 세션 (Discussion Section) 링크에 학습한 것에 대하여 기록한다.
+- 또한, 각 Wiki 페이지에 실습 세션이 있는 경우, 해당 코드를 GitHub Repository에 업로드 한다.
+  - 파일명/프로젝트명은 챕터번호_실습인덱스_영문이니셜로 한다.
+  - 예) 01_01_csp.swift
